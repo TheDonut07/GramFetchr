@@ -6,7 +6,7 @@
 🌐 **Live Demo:** [gramfetchr.com](https://gramfetchr.com/)
 
 <div align="center">
-  <img src="https://gramfetchr.com/GramFetchrDownloaderBanner.png" alt="GramFetchr Banner" width="500"/>
+  <img src="https://gramfetchr.com/hero-300.png" alt="GramFetchr Banner" width="250"/>
 </div>
 
 ## 🎯 Overview
